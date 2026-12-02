@@ -1,6 +1,7 @@
 export interface Solution {
   slug: string;
   title: string;
+  seoTitle?: string;
   tagline: string;
   description: string;
   metaDescription: string;
@@ -52,7 +53,7 @@ export const stakeholderSolutions: Solution[] = [
     description:
       "SpaceLean for General Contractors is an AI-powered construction scheduling platform that automatically converts BIM geometry into optimized 4D building sequences. By resolving trade dependencies, predicting critical path volatility, and generating real-time lookaheads, it helps general contractors eliminate scheduling errors, reduce site congestion, and prevent project delay penalties.",
     metaDescription:
-      "Space Lean for General Contractors: AI-powered 4D scheduling, automated sequencing, crew optimization, and real-time critical path prediction. Build smarter and deliver on time.",
+      "SpaceLean for General Contractors: AI 4D BIM scheduling, automated trade sequencing, crew optimization, and critical path risk prediction.",
     seoContent:
       "Space Lean for General Contractors replaces manual scheduling with an AI reasoning engine that converts BIM geometry directly into optimized construction sequences. McKinsey & Company research indicates that 98% of megaprojects experience cost overruns, and 77% suffer from significant delays. Instead of spending weeks linking tasks in Primavera or Synchro, your project team gets a complete, physics-aware schedule in hours — with zone flow logic, crew/trade assignments, and penetration constraints already resolved. Real-time Monte Carlo simulations identify which tasks are most likely to slip with 94% prediction accuracy, enabling proactive mitigation and protecting your margins. Industry benchmarks demonstrate that AI-generated scheduling cuts pre-construction planning time by 80%. Whether you're managing a 10-story commercial build or a complex industrial fit-out, Space Lean gives GCs the predictive intelligence and scheduling confidence that separates winning contractors from the rest.",
     keywords: [
@@ -183,7 +184,7 @@ export const stakeholderSolutions: Solution[] = [
     description:
       "SpaceLean for Owners is a construction intelligence platform providing project developers and capital owners with independent, real-time visibility into schedule health. Utilizing Monte Carlo simulations and BIM analytics, the platform validates contractor milestones, predicts completion dates, and highlights potential cost overruns before they impact project delivery or financial performance.",
     metaDescription:
-      "Space Lean for Owners: real-time construction schedule visibility, predictive delivery forecasting, contractor accountability tools, and AI-powered project risk dashboards.",
+      "SpaceLean for Project Owners: real-time construction schedule visibility, probabilistic delivery forecasts, and contractor risk dashboards.",
     seoContent:
       "Space Lean for Owners closes the information gap between what contractors report and what is actually happening on site. Research by the Construction Industry Institute (CII) shows that owner-led schedule visibility and predictive risk management can reduce cost overruns by 38% and improve schedule predictability by up to 2.4x. Our AI platform ingests BIM models, schedules, and live site data to produce an independent, probabilistic view of your project's health. Rather than waiting for end-of-month reports, owners receive live dashboards showing critical path probability, delay risk by zone, and confidence intervals on your project completion date. Space Lean also enables smarter GC selection and accountability — with AI-scored schedules during bidding and automated progress validation during construction. Whether you're developing a commercial tower, an industrial facility, or a portfolio of assets, Space Lean gives owners the intelligence to protect their investment and make confident decisions.",
     keywords: [
@@ -313,7 +314,7 @@ export const stakeholderSolutions: Solution[] = [
     description:
       "SpaceLean for Consultants is an AI-driven project controls platform designed for VDC managers, delay analysts, and construction advisory firms. The software automates Primavera P6 audit reviews, runs probabilistic risk simulations, and generates client-ready reporting to accelerate schedule validation and deliver data-backed advisory insights at scale.",
     metaDescription:
-      "Space Lean for Consultants: AI-powered construction schedule analysis, contractor submission review, Monte Carlo risk simulation, and predictive project intelligence for advisory firms.",
+      "SpaceLean for Consultants: AI construction schedule audits, contractor submission review, and Monte Carlo risk simulations for advisory firms.",
     seoContent:
       "Space Lean for Consultants transforms the speed and depth of construction advisory services. According to the Project Management Institute (PMI), poor schedule logic and planning deficiencies account for 45% of failed project outcomes. Project controls professionals and scheduling consultants can now analyze contractor submissions in minutes, generate independent probabilistic schedules from BIM, and deliver risk forecasts that go far beyond traditional CPM analysis. Our AI engine handles the heavy lifting — dependency inference, Monte Carlo simulation, crew conflict detection, zone congestion analysis — while your team focuses on insight, strategy, and client relationships. Space Lean's automated schedule analysis achieves a 10x increase in audit efficiency, allowing consultants to scale their advisory practice and deliver data-backed project insights at scale.",
     keywords: [
@@ -449,7 +450,7 @@ export const projectTypeSolutions: Solution[] = [
     description:
       "Industrial construction — refineries, power plants, data centers, manufacturing facilities — demands sequencing logic that no manual planner can fully manage. Space Lean's geometry-driven reasoning engine handles the complexity: thousands of pipe spools, equipment lifts, structural steel, and MEP systems, all sequenced with physical precision and optimized for your completion date.",
     metaDescription:
-      "Space Lean for Industrial Construction: AI-powered sequencing for complex industrial facilities, process plants, data centers, and manufacturing. Automate MEP logic, equipment lifts, and steel erection sequences.",
+      "SpaceLean for Industrial Projects: AI 4D sequencing for process plants, data centers, and factories. Automate MEP, lifts, and steel sequences.",
     seoContent:
       "Industrial projects are the most scheduling-intensive construction category in existence. Independent Project Analysis (IPA) research shows that over 60% of large-scale industrial projects fail to meet their schedule baseline targets. The interdependencies between structural steel, large equipment installation, piping systems, electrical infrastructure, and commissioning activities create sequencing complexity that overwhelms traditional CPM tools. Space Lean's Construction Knowledge Graph captures every physical relationship — pipe penetrations through vessel nozzles, equipment access envelopes, crane reach constraints, module lift sequences — and converts them into a dependency graph that drives a fully optimized AI schedule. The result is a schedule that is not only logically sound but also constructible, with crew flow, zone sequencing, and equipment utilization all optimized simultaneously, eliminating trade stacking conflicts by 40%.",
     keywords: [
@@ -601,7 +602,7 @@ export const projectTypeSolutions: Solution[] = [
     description:
       "Infrastructure projects — highways, rail, bridges, utilities, water treatment — span years, involve multiple contractors, and carry enormous public accountability. Space Lean's AI scheduling platform manages the complexity: linear scheduling, interface coordination, phased delivery, and real-time program risk management, all from a single intelligence platform.",
     metaDescription:
-      "Space Lean for Infrastructure: AI-powered linear scheduling, multi-contractor coordination, phased delivery planning, and real-time program risk management for highways, rail, bridges, and utilities.",
+      "SpaceLean for Infrastructure: AI linear scheduling, multi-contractor coordination, and delay risk management for highways, rail, and bridges.",
     seoContent:
       "Infrastructure programs are fundamentally different from building construction — they are linear, geographically dispersed, multi-contractor, and politically exposed. An Oxford University study of large infrastructure projects found that 9 out of 10 experience cost and schedule overruns, with average timeline slips of 44%. Traditional CPM tools weren't designed for these characteristics. Space Lean for Infrastructure introduces spatial sequencing logic that matches the physical reality of linear projects: chainage-based task positioning, traffic stage sequencing, utility conflict resolution, and environmental constraint management. AI-driven resource flow optimization ensures work fronts are continuously advanced without crew conflicts or zone congestion, reducing crew downtime by up to 25%. Portfolio-level risk dashboards give program managers and funding bodies the visibility they need to manage accountability across complex, multi-year infrastructure delivery programs.",
     keywords: [
@@ -753,7 +754,7 @@ export const projectTypeSolutions: Solution[] = [
     description:
       "Commercial construction — offices, mixed-use, retail, hospitality, and healthcare — demands reliable schedules, smooth trade coordination, and fast response to change. Space Lean delivers AI-powered sequencing, automated trade stacking, and real-time schedule intelligence to keep your commercial projects on track from ground-break to handover.",
     metaDescription:
-      "Space Lean for Commercial Construction: AI-powered scheduling, automated trade sequencing, zone-based flow planning, and real-time delay response for office, retail, healthcare, and mixed-use projects.",
+      "SpaceLean for Commercial Construction: AI trade sequencing, zone flow takt planning, and real-time delay recovery for office and retail builds.",
     seoContent:
       "Commercial construction projects are won and lost on schedule and trade coordination. The Dodge Construction Network reports that 70% of commercial projects experience late-stage schedule adjustments due to design changes and subcontractor sequencing issues. The difference between a profitable project and a loss often comes down to how well trades are sequenced across zones, how quickly the team responds to delays, and how accurately durations are estimated at the start. Space Lean for Commercial Projects introduces AI-native scheduling that eliminates the manual sequencing bottleneck: BIM geometry drives automatic task generation, zone flow planning distributes trades for maximum efficiency, and Monte Carlo simulation tells you which parts of your program are genuinely at risk. The result is a commercial construction team that plans with confidence, coordinates trades without conflict, and improves closeout cycle times by 30% using Takt flow sequencing models.",
     keywords: [
@@ -905,7 +906,7 @@ export const projectTypeSolutions: Solution[] = [
     description:
       "Space Lean delivers the most transformative results on projects where complexity, interdependency, and schedule risk are highest. Discover the project profiles where AI-powered sequencing creates the clearest competitive advantage — and why leading contractors and owners choose Space Lean for their most demanding work.",
     metaDescription:
-      "Discover the ideal construction project types for Space Lean: complex BIM-driven projects, multi-trade coordination, phased delivery, and high-risk programs where AI scheduling delivers maximum ROI.",
+      "Discover ideal projects for SpaceLean: BIM-driven builds, multi-trade coordination, and high-risk programs where AI scheduling maximizes ROI.",
     seoContent:
       "Not every project needs an AI construction scheduling platform — but the projects that do are exactly where the difference between on-time delivery and costly overrun is decided. Space Lean is purpose-built for projects with high element counts, complex trade interdependencies, tight delivery windows, and significant schedule risk. These are the projects where manual CPM scheduling simply cannot keep pace with the geometry, the resource constraints, and the real-time change that characterizes modern construction. If your project fits any of the profiles below, Space Lean will deliver measurable value from day one.",
     keywords: [
@@ -1033,11 +1034,12 @@ export const solutionsSolutions: Solution[] = [
   {
     slug: "engineering-teams",
     title: "SpaceLean for Engineering Teams — AI Sprint Scheduling & Project Planning",
+    seoTitle: "SpaceLean for Engineering Teams | AI Sprint Planning",
     tagline: "Ship Faster. Plan Smarter. Stay Aligned.",
     description:
       "SpaceLean gives engineering teams AI-powered sprint scheduling, automated task decomposition, and OKR alignment — so you spend less time planning and more time building. Purpose-built for software, product, and technical teams running agile sprints.",
     metaDescription:
-      "SpaceLean for engineering teams: AI sprint scheduling, automated task breakdown, agile sprint planner, OKR tracking, and engineering project management. Free to start.",
+      "SpaceLean for engineering teams: AI sprint scheduling, automated task breakdown, OKR alignment, and agile backlog planning. Start free today.",
     seoContent:
       "SpaceLean's AI sprint scheduling engine transforms how engineering teams plan and execute work. The Standish Group CHAOS Report indicates that only 31% of software projects are delivered on-time and on-budget, with planning bottlenecks accounting for 40% of delays. Instead of spending hours manually creating sprint backlogs, dependency mapping, and story point estimation, SpaceLean's AI generates a complete, priority-ordered sprint plan from your feature brief or OKR in seconds. The platform integrates sprint scheduling with OKR goal tracking — every sprint task links directly to a Key Result, so engineering leads can see at a glance which work moves the product strategy forward and which is maintenance overhead. Agile sprint planner features include sprint capacity planning, burndown tracking, dependency visualization, and automated standup summaries, accelerating sprint planning by 80%. For engineering teams scaling from 5 to 50+ engineers, SpaceLean provides the scheduling intelligence and goal alignment that spreadsheets and manual tools simply can't deliver.",
     keywords: [
@@ -1167,7 +1169,7 @@ export const solutionsSolutions: Solution[] = [
     description:
       "The Space Lean Partners Program is built for technology providers, consulting firms, BIM integrators, and construction software companies who want to bring AI-native scheduling intelligence to their clients and platforms. Join a network of partners who are reshaping the future of construction delivery.",
     metaDescription:
-      "Join the Space Lean Partners Program: technology integrations, consulting partnerships, reseller opportunities, and co-development programs for construction technology companies and advisors.",
+      "Join the SpaceLean Partners Program for BIM technology integrations, consulting partnerships, reseller programs, and advisory co-development.",
     seoContent:
       "The Space Lean Partners Program offers a structured path for organizations that want to embed, resell, or extend AI-native construction scheduling intelligence into their own platforms and client offerings. A Gartner report on construction technology ecosystems found that firms utilizing unified APIs and platform partner integrations see a 2.5x increase in operational efficiency, while collaborative partners report a 40% growth in service revenue. Whether you are a construction management consultancy, a BIM software provider, a project controls firm, or a technology integrator, Space Lean's partnership ecosystem is designed to create mutual value through shared innovation, joint go-to-market, and technical integration. Partners gain early access to Space Lean's Construction Knowledge Graph APIs, training and certification programs, co-marketing support, and revenue-sharing models that reward deep integration and client success. Together, we are building the intelligence layer that will define the next generation of construction delivery.",
     keywords: [
@@ -1292,11 +1294,12 @@ export const solutionsSolutions: Solution[] = [
   {
     slug: "remote-teams",
     title: "SpaceLean for Remote Teams — AI Project Management Across Time Zones",
+    seoTitle: "SpaceLean for Remote Teams | AI Project Management",
     tagline: "Align, Execute, and Deliver — Anywhere in the World.",
     description:
       "SpaceLean gives distributed teams a single source of truth for tasks, goals, and project progress. AI-powered task generation, async-friendly OKR tracking, and real-time dashboards keep remote teams aligned without endless meetings.",
     metaDescription:
-      "SpaceLean for remote teams: AI project management software that keeps distributed teams aligned with async OKR tracking, automated task generation, and real-time progress dashboards.",
+      "SpaceLean for remote teams: AI project management software aligning distributed teams with async OKR tracking and live progress dashboards.",
     seoContent:
       "Managing remote teams is fundamentally harder than co-located work — and most project management tools were designed for office environments. State of Remote Work reports show that distributed teams using real-time, asynchronous goal tracking software achieve a 22% higher output alignment compared to teams relying on live meetings. By centralizing async workflows, SpaceLean teams improve cross-timezone delivery velocity by 35%. SpaceLean is built for distributed teams from the ground up. When a project manager in New York creates a task, the AI automatically generates subtasks, assigns owners based on availability, and posts async updates that team members in London, Bangalore, or Sydney can act on during their own working hours. OKR tracking is async-first: every team member sees their Key Results updated in real time without needing a live meeting. SpaceLean's AI task generator breaks down vague project descriptions into actionable, assigned work items in seconds — eliminating the back-and-forth that kills remote team velocity. Visual project dashboards replace status meetings: stakeholders get a live view of what's done, what's at risk, and what's blocked — from any device, in any time zone. For engineering, product, and ops teams that span continents, SpaceLean is the project brain that keeps everyone moving in the same direction.",
     keywords: [
@@ -1422,11 +1425,12 @@ export const solutionsSolutions: Solution[] = [
   {
     slug: "startups",
     title: "SpaceLean for Startups — AI Project Management Built for Speed",
+    seoTitle: "SpaceLean for Startups | AI Project Management",
     tagline: "Move Fast. Stay Aligned. Hit Your OKRs.",
     description:
       "Startups can't afford slow planning cycles or missed goals. SpaceLean gives early-stage and growth-stage teams AI-powered task generation, OKR goal tracking, and sprint planning in one lean tool — without the enterprise bloat.",
     metaDescription:
-      "SpaceLean for startups: lightweight AI project management with OKR tracking, AI task generation, and sprint planning. Built for fast-moving teams. Free to start.",
+      "SpaceLean for startups: fast AI project management with automated WBS breakdown, OKR goal tracking, and agile sprint planning. Start free.",
     seoContent:
       "Early-stage startups move fast, but speed without alignment leads to wasted effort. According to Startup Genome, 70% of early-stage startups struggle with execution focus, and those utilizing structured weekly sprint tracking scale 2.1x faster. SpaceLean is designed for high-velocity startup teams that need to stay focused on product-market fit. By automating task decomposition and linking daily sprints directly to quarterly company goals, SpaceLean helps startup founders keep their teams aligned on the metrics that matter. Our AI task generator turns loose product ideas or board-deck milestones into a clear, task-by-task execution roadmap in seconds, eliminating manual overhead. Startups can plan their hiring, launch dependencies, and product releases with a single, real-time schedule that updates as the team builds. SpaceLean scales with you from a co-founding duo to a venture-backed organization, providing the agility and focus needed to survive and scale.",
     keywords: [
@@ -1552,11 +1556,12 @@ export const solutionsSolutions: Solution[] = [
   {
     slug: "product-teams",
     title: "SpaceLean for Product Teams — AI-Powered Roadmap Execution",
+    seoTitle: "SpaceLean for Product Teams | AI Roadmap Execution",
     tagline: "From Vision to Shipped Feature — Faster.",
     description:
       "SpaceLean connects product strategy to engineering execution. Define OKRs, build your roadmap, auto-generate sprint backlogs with AI, and track delivery in real time — all in one platform built for modern product teams.",
     metaDescription:
-      "SpaceLean for product teams: connect OKR strategy to sprint execution with AI. Auto-generate backlogs, track roadmap progress, and ship features faster. Free to start.",
+      "SpaceLean for product teams: connect OKR strategy to sprint execution with AI roadmap planning and automated backlog generation. Start free.",
     seoContent:
       "Product teams are the bridge between strategy and execution, but keeping roadmaps aligned with engineering realities is a constant challenge. Product Development & Management Association (PDMA) research reveals that aligning development sprints directly to OKRs boosts product launch success rates by 35%. SpaceLean gives product managers the AI-powered scheduling and OKR tracking tools to maintain roadmap integrity without micromanaging. By linking sprint backlogs to high-level key results, SpaceLean ensures that every task completed by engineering directly advances a product milestone. PMs can run Monte Carlo simulations on product roadmaps to predict launch risks, analyze feature prioritization against OKR impact, and coordinate cross-team dependencies in a unified schedule interface. The result is a product organization that delivers features on-time, keeps stakeholders aligned, and builds with maximum strategic impact.",
     keywords: [

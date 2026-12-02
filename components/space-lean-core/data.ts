@@ -33,6 +33,8 @@ export type Feature = {
   title: string;
   subtitle: string;
   description: string;
+  seoDescription?: string;
+  cardDescription?: string;
   keyPoints: string[];
   benefits: FeatureBenefit[];
   image: string;
@@ -74,6 +76,8 @@ export const FEATURES: Feature[] = [
     title: "Kanban Board System",
     description:
       "A construction-native Kanban that maps directly to your project phases. Move tasks across configurable swim-lanes — Planned, In Progress, On Hold, Done — and see schedule impact in real time without leaving the board.",
+    seoDescription:
+      "Map construction phases to Kanban swim-lanes with WIP limits, role-based subcontractor visibility, and instant master Gantt synchronization.",
     keyPoints: [
       "Drag-and-drop cards auto-update the linked Gantt schedule",
       "Swim-lanes configurable per project phase or trade package",
@@ -101,6 +105,8 @@ export const FEATURES: Feature[] = [
     title: "BIM Model Visualisation",
     description:
       "Explore your building information models in an interactive 3D environment. Visualise architectural and engineering elements, inspect individual components and understand how model elements connect with construction activities and project schedules.",
+    seoDescription:
+      "Explore 3D IFC BIM models in the browser. Inspect building elements, review quantities, and connect model geometry to 4D schedules with SpaceLean.",
     keyPoints: [
       "Interactive 3D Visualisation – Explore and navigate detailed BIM building models.",
       "IFC Model Integration – Work with building information models imported into the platform.",
@@ -129,6 +135,8 @@ export const FEATURES: Feature[] = [
     title: "Task Adding & Management",
     description:
       "Create tasks from BIM elements, templates, or plain text in seconds. The AI infers predecessors, assigns logical durations based on historical data, and slots each task into the optimal position in your programme.",
+    seoDescription:
+      "Create construction tasks from BIM elements or plain text. SpaceLean AI infers predecessors, durations, and WBS structure in seconds.",
     keyPoints: [
       "Natural language task creation — describe the work, AI structures it",
       "AI-suggested duration from project type and element size",
@@ -156,6 +164,8 @@ export const FEATURES: Feature[] = [
     title: "Risk Analysis",
     description:
       "SpaceLean continuously monitors your schedule against weather feeds, supply chain signals, and historical delay patterns. Risks surface as ranked alerts before they cascade — giving your team time to act, not react.",
+    seoDescription:
+      "Monitor construction schedules against live weather feeds, supply chain signals, and Monte Carlo delay risks to flag bottlenecks early.",
     keyPoints: [
       "Monte Carlo simulation runs on every schedule save",
       "Critical path volatility score updated daily",
@@ -183,6 +193,8 @@ export const FEATURES: Feature[] = [
     title: "AI Sequencing Engine",
     description:
       "SpaceLean converts your BIM geometry into a Construction Knowledge Network, then uses a constraint solver to produce multiple valid build strategies simultaneously — fast-track, low-risk, and takt flow — without a single manual dependency link.",
+    seoDescription:
+      "Convert 3D BIM models into buildable 4D CPM schedules using AI knowledge graphs to generate fast-track, takt, and low-risk strategies.",
     keyPoints: [
       "Penetration and adjacency constraints inferred directly from geometry",
       "Produces 3–5 distinct strategies per project automatically",
@@ -210,6 +222,8 @@ export const FEATURES: Feature[] = [
     title: "Monte Carlo Critical Path",
     description:
       "Rather than a single deterministic critical path, SpaceLean runs 1,000 schedule simulations on every save. Each task gets a criticality probability, zone congestion penalty, and crew bottleneck score — surfacing future critical tasks days before traditional CPM would.",
+    seoDescription:
+      "Run 1,000 Monte Carlo schedule simulations on every save to compute criticality probabilities, zone congestion penalties, and delay risk.",
     keyPoints: [
       "1,000 Monte Carlo simulations on every schedule save",
       "Criticality probability per task — not just binary critical/not",
@@ -237,6 +251,8 @@ export const FEATURES: Feature[] = [
     title: "Real-Time Resequencing",
     description:
       "When a task slips, SpaceLean traverses the dependency network, isolates only affected downstream tasks, re-runs the Monte Carlo simulation, and delivers a revised schedule in under one second — crew conflicts resolved automatically, no planner intervention needed.",
+    seoDescription:
+      "Automatically isolate affected downstream construction tasks and re-solve crew conflicts in under a second when jobsite delays happen.",
     keyPoints: [
       "Network traversal isolates only the impacted downstream subset",
       "Monte Carlo + CP-SAT re-solves affected tasks in under 1 second",
@@ -253,6 +269,38 @@ export const FEATURES: Feature[] = [
     image: "/screenshots/resequencing.png",
     accentColor: "text-cyan-500",
     color: "from-emerald-50 to-white",
+  },
+
+  // 8 ─ Gantt Chart Scheduling
+  {
+    id: "gantt-chart-scheduling",
+    slug: "gantt-chart-scheduling",
+    icon: CalendarClock,
+    subtitle: "PROJECT SCHEDULING",
+    title: "Gantt Chart Scheduling",
+    description:
+      "Visualise construction project schedules through interactive Gantt charts. Track activity durations, understand task dependencies and monitor project timelines with clear visual scheduling. Identify critical path activities through highlighted schedule bars and gain better visibility into construction sequences and project progress.",
+    seoDescription:
+      "Visualise construction schedules with interactive Gantt charts. Track durations, task dependencies, and critical path highlights with SpaceLean.",
+    cardDescription:
+      "Visualise construction project timelines, track activity durations, understand task dependencies and identify critical path activities through interactive Gantt charts.",
+    keyPoints: [
+      "Interactive Gantt Chart – Visualise project activities, task durations and scheduling information through an interactive Gantt chart interface.",
+      "Critical Path Highlighting – Identify and visually distinguish critical path activities using highlighted schedule bars, making important project activities easier to recognise.",
+      "Task Dependencies & Relationships – Understand relationships and dependencies between project activities through visual connecting lines.",
+      "Flexible Timeline Views – Explore project schedules using different timeline views, including Day, Week, Month and Quarter.",
+      "Schedule Zoom & Navigation – Navigate project schedules using zoom, fit-to-screen and timeline navigation controls.",
+      "Activity Schedule Visualisation – View construction activities across project timelines and understand their planned sequence and duration.",
+    ],
+    benefits: [
+      { icon: CalendarClock, metric: "100%",      label: "Schedule visibility" },
+      { icon: CalendarClock, metric: "4 Views",   label: "Day, Week, Month, Quarter" },
+      { icon: CalendarClock, metric: "Real-time", label: "Dependency tracking" },
+      { icon: CalendarClock, metric: "<1s",       label: "Interactive navigation" },
+    ],
+    image: "/gantt-chart-scheduling.png",
+    accentColor: "text-cyan-500",
+    color: "from-blue-50 to-white",
   },
 ];
 

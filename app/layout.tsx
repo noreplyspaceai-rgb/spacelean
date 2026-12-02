@@ -15,9 +15,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "SpaceLean | AI-Powered Lean Project Management & Construction Scheduling Software",
+  title: "SpaceLean | AI Construction Scheduling Platform",
   description:
-    "SpaceLean is an AI-powered construction scheduling platform. Auto-generate BIM-based schedules, predict critical path risks, and optimize crews in real time.",
+    "Auto-generate 4D BIM construction schedules, predict critical path risks, and coordinate trade crews in real time with SpaceLean AI. Start free.",
   keywords: [
     "SpaceLean",
     "AI project management software",

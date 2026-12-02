@@ -3,7 +3,7 @@ import CPMCalculatorClient from "./CPMCalculatorClient";
 
 export const metadata: Metadata = {
   title: "Construction CPM Calculator | SpaceLean",
-  description: "Calculate Early Start, Early Finish, Late Start, Late Finish, Total Float, Critical Activities, and the Critical Path for your construction schedule using the Critical Path Method.",
+  description: "Calculate Early Start, Early Finish, Late dates, Total Float, and the Critical Path for construction project schedules with our free online CPM solver.",
   keywords: [
     "construction CPM calculator",
     "critical path calculator",

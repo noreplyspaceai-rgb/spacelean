@@ -6,7 +6,7 @@ import { solutions } from "@/lib/solutions-data";
 export const metadata: Metadata = {
   title: "Sitemap | SpaceLean — All Pages & Resources",
   description:
-    "Browse every SpaceLean page — AI construction scheduling, industry solutions, blog posts, comparison guides, free AI tools, pricing, videos, and more resources.",
+    "Browse every SpaceLean page, including AI construction scheduling features, industry solutions, comparison guides, free tools, and engineering blogs.",
   keywords: [
     "SpaceLean sitemap",
     "SpaceLean pages",
@@ -55,12 +55,12 @@ export default function SitemapPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <header className="mb-12">
+        <section className="mb-12">
           <h1 className="text-4xl font-bold text-gray-900 mb-4">Sitemap</h1>
           <p className="text-xl text-gray-600">
             A complete directory of all pages on SpaceLean. Find AI-powered task management solutions, in-depth blog posts, competitor comparisons, free tools, and more.
           </p>
-        </header>
+        </section>
 
         <div className="space-y-12">
           {/* Main Pages */}
@@ -147,6 +147,14 @@ export default function SitemapPage() {
                   className="text-purple-600 hover:text-purple-700 hover:underline"
                 >
                   Comparisons
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/support"
+                  className="text-purple-600 hover:text-purple-700 hover:underline"
+                >
+                  Support &amp; Help Centre
                 </Link>
               </li>
               <li>

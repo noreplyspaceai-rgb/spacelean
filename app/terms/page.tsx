@@ -62,7 +62,7 @@ export default function TermsPage() {
         <main className="min-h-screen bg-[#fafafa] text-primary-text pt-40 pb-32">
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
             <div className="max-w-4xl mx-auto px-6">
-                <header className="mb-20">
+                <section className="mb-20">
                     <h1 className="text-5xl sm:text-7xl font-bold tracking-tighter mb-8 leading-[1.1]">
                         Terms of <br />
                         <span className="text-gray-300">Service.</span>
@@ -70,7 +70,7 @@ export default function TermsPage() {
                     <p className="text-xl text-gray-500 font-light leading-relaxed">
                         Last updated: February 18, 2026. Please read these terms carefully before using our AI-powered orchestration platform.
                     </p>
-                </header>
+                </section>
 
                 <div className="space-y-16">
                     {sections.map((section, index) => (

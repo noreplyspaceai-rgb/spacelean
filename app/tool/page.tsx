@@ -3,7 +3,7 @@ import ToolClient from "./ToolClient";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-    title: "Free AI Task Generator — Break Any Project into Steps | SpaceLean",
+    title: "Free AI Task Generator — Project Planner | SpaceLean",
     description:
         "Free AI Task Generator by SpaceLean — transform any project description into a prioritized, dependency-mapped task list in seconds. No account required.",
     keywords: [

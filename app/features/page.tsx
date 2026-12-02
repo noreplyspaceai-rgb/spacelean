@@ -4,7 +4,7 @@ import FeaturesClient from '../../components/FeaturesClient';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: "Features | SpaceLean — AI Task Management, Kanban & Lean Scheduling Tools",
+    title: "Features | SpaceLean AI Construction Scheduling Tools",
     description:
         "SpaceLean features AI task decomposition, real-time Kanban boards, smart automation, and lean scheduling. Deliver projects 40% faster. Free to start today.",
     keywords: [
@@ -162,24 +162,26 @@ export default function FeaturesPage() {
     return (
         <div className="min-h-screen text-primary-text font-sans">
             <main>
+                <FeaturesClient />
+
                 {/* Server-rendered content for SEO */}
                 <div className="sr-only">
-                    <h1>SpaceLean Features — AI Task Management & Lean Scheduling Tools</h1>
+                    <h2>SpaceLean Features — AI Task Management &amp; Lean Scheduling Tools</h2>
                     <p>
                         SpaceLean combines AI task decomposition, real-time Kanban boards, and intelligent
                         automation to help teams deliver projects faster. Used by construction, engineering,
                         and product teams worldwide.
                     </p>
 
-                    <h2>Core Features</h2>
+                    <h3>Core Features</h3>
                     {featuresSummary.map((f) => (
                         <section key={f.title}>
-                            <h3>{f.title}</h3>
+                            <h4>{f.title}</h4>
                             <p>{f.description}</p>
                         </section>
                     ))}
 
-                    <h2>Related Resources</h2>
+                    <h3>Related Resources</h3>
                     <ul>
                         <li><Link href="/solutions">Solutions for Every Team</Link></li>
                         <li><Link href="/space-lean-core">Space Lean Core Platform</Link></li>
@@ -188,8 +190,6 @@ export default function FeaturesPage() {
                         <li><Link href="/blogs/okr-templates-every-team">Free OKR Templates</Link></li>
                     </ul>
                 </div>
-
-                <FeaturesClient />
 
                 <script
                     type="application/ld+json"

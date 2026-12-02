@@ -10,9 +10,9 @@ import {
 import { SolutionsIndexClient } from "@/components/SolutionsClient";
 
 export const metadata: Metadata = {
-  title: "Solutions | SpaceLean — Construction Intelligence Across Every Stage",
+  title: "Solutions | SpaceLean Construction Scheduling Platform",
   description:
-    "Connect planning, scheduling, risk, field operations, and project controls in one construction intelligence platform. Discover SpaceLean's available and upcoming solutions.",
+    "Connect BIM planning, scheduling, delay risk analysis, and field coordination in one AI construction intelligence platform for GCs and owners.",
   keywords: [
     "AI construction scheduling software",
     "construction project management AI",
@@ -187,12 +187,19 @@ export default function SolutionsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
-      {/* Server-rendered content for SEO crawlers */}
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
-        <h1 className="sr-only">SpaceLean Solutions — AI Scheduling for Every Team</h1>
+      <SolutionsIndexClient
+        nav={solutionsNav}
+        stakeholderSolutions={stakeholderSolutions}
+        projectTypeSolutions={projectTypeSolutions}
+        solutionsSolutions={solutionsSolutions}
+      />
 
-        <nav aria-label="Solutions overview" className="sr-only">
-          <h2>Solutions by Stakeholder</h2>
+      {/* Server-rendered content for SEO crawlers */}
+      <div className="sr-only">
+        <h2>SpaceLean Solutions — AI Scheduling for Every Team</h2>
+
+        <nav aria-label="Solutions overview">
+          <h3>Solutions by Stakeholder</h3>
           <ul>
             {stakeholderSolutions.map((s) => (
               <li key={s.slug}>
@@ -202,7 +209,7 @@ export default function SolutionsPage() {
             ))}
           </ul>
 
-          <h2>Solutions by Project Type</h2>
+          <h3>Solutions by Project Type</h3>
           <ul>
             {projectTypeSolutions.map((s) => (
               <li key={s.slug}>
@@ -212,7 +219,7 @@ export default function SolutionsPage() {
             ))}
           </ul>
 
-          <h2>Programs & Partnerships</h2>
+          <h3>Programs &amp; Partnerships</h3>
           <ul>
             {solutionsSolutions.map((s) => (
               <li key={s.slug}>
@@ -223,13 +230,6 @@ export default function SolutionsPage() {
           </ul>
         </nav>
       </div>
-
-      <SolutionsIndexClient
-        nav={solutionsNav}
-        stakeholderSolutions={stakeholderSolutions}
-        projectTypeSolutions={projectTypeSolutions}
-        solutionsSolutions={solutionsSolutions}
-      />
     </main>
   );
 }

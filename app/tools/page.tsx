@@ -4,7 +4,7 @@ import { Network, ArrowRight, FileText, ClipboardCheck, Calculator, ShieldAlert 
 
 export const metadata: Metadata = {
   title: "Construction Planning Tools | SpaceLean",
-  description: "Free online construction planning tools built for planners, project managers, and scheduling professionals. Calculate critical path, float, conversion tools, and more.",
+  description: "Access free online construction planning tools built for schedulers and project managers: CPM calculator, cost estimator, daily logs, and checklists.",
   keywords: [
     "construction planning tools",
     "free construction tools",

@@ -104,7 +104,7 @@ export default function AboutHero() {
             </span>
           </motion.div>
 
-          <motion.h2
+          <motion.h1
             {...fadeUp(0.12)}
             className="text-3xl sm:text-5xl font-normal lg:text-4xl tracking-tight leading-tight text-cyan-500 max-w-xl"
           >
@@ -114,7 +114,7 @@ export default function AboutHero() {
             </span>{" "}
             <br />
             platform.
-          </motion.h2>
+          </motion.h1>
 
           <motion.p {...fadeUp(0.18)} className="mt-6 max-w-lg">
             <span className="block border-l-4 border-cyan-400 pl-4">

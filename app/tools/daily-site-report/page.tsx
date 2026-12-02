@@ -3,7 +3,7 @@ import DailySiteReportClient from "./DailySiteReportClient";
 
 export const metadata: Metadata = {
   title: "Construction Daily Site Report Generator | SpaceLean",
-  description: "Create a structured daily construction site report by recording manpower, work completed, materials, equipment, issues, safety information, and project progress.",
+  description: "Create structured daily construction site reports tracking crew manpower, completed work, equipment, safety logs, delays, and field progress online.",
   keywords: [
     "construction daily site report",
     "daily site report generator",

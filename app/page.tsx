@@ -14,6 +14,11 @@ const ProductCapabilities = dynamic(() => import("@/components/ProductCapabiliti
   loading: () => <div className="min-h-[400px]" />,
 });
 
+const TrustInfrastructure = dynamic(() => import("@/components/TrustInfrastructure"), {
+  ssr: true,
+  loading: () => <div className="min-h-[180px]" />,
+});
+
 const FeaturesGrid = dynamic(() => import("@/components/FeaturesGrid"), {
   ssr: true,
   loading: () => <div className="min-h-[700px]" />,
@@ -440,6 +445,7 @@ export default function Home() {
       <WhyUs />
       <DashboardShowcase />
       <ProductCapabilities />
+      <TrustInfrastructure />
       <AudienceSection />
       {/* 2. Social Proof — Trust */}
       {/* <SocialProof /> */}

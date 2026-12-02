@@ -5,7 +5,7 @@ import { blogPosts } from '@/lib/blog-data';
 import { Sparkles, ArrowRight, Clock, ChevronLeft, ChevronRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Blog | SpaceLean — AI Construction Scheduling & Productivity Insights',
+  title: 'Blog | SpaceLean AI Construction Scheduling Insights',
   description:
     'Insights on AI-powered construction scheduling, lean project management, team productivity, and the future of construction technology.',
   alternates: {

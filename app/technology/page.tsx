@@ -3,9 +3,9 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Powered by VeritasGraph — Verifiable AI & Source Attribution | SpaceLean",
+  title: "VeritasGraph Technology — Verifiable AI | SpaceLean",
   description:
-    "Learn how SpaceLean uses VeritasGraph, an open-source GraphRAG knowledge-graph framework, to ground construction schedules, 4D BIM predictions, and AI answers with verifiable citations.",
+    "See how SpaceLean uses VeritasGraph GraphRAG technology to ground 4D BIM schedules, risk predictions, and AI project answers in verifiable sources.",
   keywords: [
     "VeritasGraph",
     "GraphRAG",

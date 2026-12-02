@@ -44,7 +44,7 @@ export async function generateMetadata({
   }
 
   return {
-    title: `${post.title} | SPACE LEAN Blog`,
+    title: `${post.seoTitle || post.title} | SpaceLean`,
     description: post.description,
     keywords: post.tags,
     authors: [{ name: post.author }],
