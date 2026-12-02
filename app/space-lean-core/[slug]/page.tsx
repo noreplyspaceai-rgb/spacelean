@@ -28,13 +28,26 @@ export async function generateMetadata({
     };
   }
 
+  const isGanttScheduling = slug === "gantt-chart-scheduling";
   const isBimVisualisation = slug === "bim-selection";
-  const title = isBimVisualisation
-    ? "BIM Model Visualisation | Spacelean"
-    : `${feature.title} | SpaceLean Core`;
-  const description = isBimVisualisation
-    ? "Explore BIM models in interactive 3D. Inspect building elements, review model properties, understand quantities and connect BIM data with construction schedules using Spacelean."
-    : feature.description;
+
+  let title = `${feature.title} | SpaceLean Core`;
+  let description = feature.seoDescription || feature.description;
+  let ogImages: string[] | undefined = undefined;
+
+  if (isGanttScheduling) {
+    title = "Gantt Chart Scheduling | SpaceLean";
+    description =
+      feature.seoDescription ||
+      "Visualise construction schedules with interactive Gantt charts. Track durations, task dependencies, and critical path highlights with SpaceLean.";
+    ogImages = ["/gantt-chart-scheduling.png"];
+  } else if (isBimVisualisation) {
+    title = "BIM Model Visualisation | Spacelean";
+    description =
+      feature.seoDescription ||
+      "Explore 3D IFC BIM models in the browser. Inspect building elements, review quantities, and connect model geometry to 4D schedules with SpaceLean.";
+    ogImages = ["/bim-model-visualisation.jpg"];
+  }
 
   return {
     title,
@@ -53,13 +66,13 @@ export async function generateMetadata({
       description,
       type: "article",
       url: `https://spacelean.ai/space-lean-core/${feature.slug}`,
-      images: isBimVisualisation ? ["/bim-model-visualisation.jpg"] : undefined,
+      images: ogImages,
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: isBimVisualisation ? ["/bim-model-visualisation.jpg"] : undefined,
+      images: ogImages,
     },
   };
 }
@@ -109,6 +122,12 @@ export default async function CoreFeaturePage({
       { name: "Project management software", sameAs: "https://www.wikidata.org/wiki/Q21074704" },
       { name: "Work breakdown structure", sameAs: "https://www.wikidata.org/wiki/Q1129994" },
       { name: "Task management", sameAs: "https://www.wikidata.org/wiki/Q3032515" },
+    ],
+    "gantt-chart-scheduling": [
+      { name: "Gantt chart", sameAs: "https://www.wikidata.org/wiki/Q193633" },
+      { name: "Critical Path Method", sameAs: "https://www.wikidata.org/wiki/Q217997" },
+      { name: "Schedule", sameAs: "https://www.wikidata.org/wiki/Q1424606" },
+      { name: "Project management", sameAs: "https://www.wikidata.org/wiki/Q179051" },
     ],
   };
 

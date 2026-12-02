@@ -73,7 +73,18 @@
   - Automatic reallocation of spatial zone access
   - Immutable audit trail logging all automatic resequencing events
 
-## 8. Subcontractor Trade Coordination & Lookaheads
+## 8. Gantt Chart Scheduling
+- **Category**: Project Scheduling
+- **Description**: Visualise construction project schedules through interactive Gantt charts. Track activity durations, understand task dependencies and monitor project timelines with clear visual scheduling. Identify critical path activities through highlighted schedule bars and gain better visibility into construction sequences and project progress.
+- **Key Capabilities**:
+  - Interactive Gantt Chart – Visualise project activities, task durations and scheduling information through an interactive Gantt chart interface.
+  - Critical Path Highlighting – Identify and visually distinguish critical path activities using highlighted schedule bars, making important project activities easier to recognise.
+  - Task Dependencies & Relationships – Understand relationships and dependencies between project activities through visual connecting lines.
+  - Flexible Timeline Views – Explore project schedules using different timeline views, including Day, Week, Month and Quarter.
+  - Schedule Zoom & Navigation – Navigate project schedules using zoom, fit-to-screen and timeline navigation controls.
+  - Activity Schedule Visualisation – View construction activities across project timelines and understand their planned sequence and duration.
+
+## 9. Subcontractor Trade Coordination & Lookaheads
 - **Category**: Field Execution
 - **Description**: Automated 2-week lookahead generation, daily site activity logs, and trade-stacking alerts to align trade contractors.
 - **Key Capabilities**:

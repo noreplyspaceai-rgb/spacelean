@@ -4,7 +4,7 @@ import { videos } from "@/lib/videos-data";
 
 // ─── SEO Metadata ─────────────────────────────────────────────────────────────
 export const metadata: Metadata = {
-  title: "SpaceLean Videos | Product Demos, BIM & AI Construction Management",
+  title: "SpaceLean Videos | Product Demos & 4D BIM Walkthroughs",
   description:
     "Watch official SpaceLean videos including AI-powered construction scheduling, BIM walkthroughs, product demonstrations, tutorials, and feature showcases.",
   keywords: [

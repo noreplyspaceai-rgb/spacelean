@@ -10,7 +10,7 @@ import { FEATURES } from "@/components/space-lean-core/data";
 
 export const metadata: Metadata = {
   title:
-    "AI Project Management & Scheduling Software | SpaceLean Core",
+    "AI Construction Scheduling Software | SpaceLean Core",
   description:
     "SpaceLean Core: AI-powered construction scheduling with BIM-driven sequencing, Monte Carlo simulation, real-time replanning, and predictive risk analysis.",
   keywords: [
@@ -76,12 +76,14 @@ export default function SpaceLeanCorePage() {
       "Self-Healing Project Timelines",
       "Zone Congestion and Crew Flow Optimization",
       "Integrated Agile Sprint Planning",
+      "Interactive Gantt Chart Scheduling",
       "Construction Scheduling Software",
       "Lean Project Management Software"
     ],
     "about": [
       { "@type": "Thing", "name": "Building Information Modeling", "sameAs": "https://www.wikidata.org/wiki/Q852174" },
       { "@type": "Thing", "name": "Critical Path Method", "sameAs": "https://www.wikidata.org/wiki/Q217997" },
+      { "@type": "Thing", "name": "Gantt chart", "sameAs": "https://www.wikidata.org/wiki/Q193633" },
       { "@type": "Thing", "name": "Industry Foundation Classes", "sameAs": "https://www.wikidata.org/wiki/Q1661642" },
       { "@type": "Thing", "name": "Lean Construction", "sameAs": "https://www.wikidata.org/wiki/Q6509514" },
       { "@type": "Thing", "name": "Monte Carlo method", "sameAs": "https://www.wikidata.org/wiki/Q231574" },

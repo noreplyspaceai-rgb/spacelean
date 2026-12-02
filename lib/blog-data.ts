@@ -1,6 +1,7 @@
 export interface BlogPost {
   slug: string;
   title: string;
+  seoTitle?: string;
   description: string;
   content: string;
   author: string;
@@ -16,8 +17,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "ai-task-management-future-productivity",
     title: "Intelligent Task Management: The Future of Productivity in 2026",
+    seoTitle: "Intelligent Task Management Guide (2026)",
     description:
-      "Discover how intelligent task management is revolutionizing the way teams work. Learn about smart prioritization, automated scheduling, and intelligent workflow optimization.",
+      "Discover how AI task management transforms workflows with automated prioritization, dependency scheduling, and faster project execution.",
     author: "Sarah Chen",
     date: "2026-01-28",
     readTime: "8 min read",
@@ -106,8 +108,9 @@ Yes. Modern AI task management platforms like SpaceLean use end-to-end encryptio
   {
     slug: "spacelean-vs-excel-trello-intelligent-planning",
     title: "SpaceLean vs Excel & Trello: Intelligent Planning vs Manual Project Management",
+    seoTitle: "SpaceLean vs Excel and Trello (2026)",
     description:
-      "Compare SpaceLean with Excel and Trello for project planning. Discover how intelligent task breakdown, automatic scheduling, and smart prioritization outperform manual tools.",
+      "Compare SpaceLean with Excel and Trello. See how AI task decomposition, automated scheduling, and priority scoring outperform manual boards.",
     author: "SpaceLean Team",
     date: "2026-02-17",
     readTime: "9 min read",
@@ -234,8 +237,9 @@ Intelligent planning uses AI to analyze project requirements, predict task durat
   {
     slug: "spacelean-vs-notion-intelligent-workspace",
     title: "SpaceLean vs Notion: Intelligent Task Management vs All-in-One Workspace",
+    seoTitle: "SpaceLean vs Notion: AI Task Management",
     description:
-      "Compare SpaceLean and Notion for productivity and project management. Discover how intelligent task creation and automatic scheduling differ from manual workspace organization.",
+      "Compare SpaceLean and Notion for project management. Discover how AI task creation and live scheduling outperform static manual templates.",
     author: "SpaceLean Team",
     date: "2026-02-17",
     readTime: "9 min read",
@@ -389,8 +393,9 @@ Ready to see how SpaceLean stacks up in detail? View our full feature comparison
   {
     slug: "stop-missing-deadlines-intelligent-scheduling",
     title: "How to Stop Missing Deadlines with Intelligent Scheduling",
+    seoTitle: "Stop Missing Deadlines with Smart Scheduling",
     description:
-      "Struggling to meet project deadlines? Learn how intelligent scheduling tools automatically prioritize tasks, predict delays, and keep teams on track without manual planning.",
+      "Meet project deadlines consistently with intelligent scheduling that auto-prioritizes tasks, forecasts risks, and adapts plans in real time.",
     author: "SpaceLean Team",
     date: "2026-02-17",
     readTime: "8 min read",
@@ -516,8 +521,9 @@ When a critical milestone is slipping, standard project management advice sugges
   {
     slug: "kanban-board-best-practices-teams",
     title: "Kanban Board Best Practices for High-Performing Teams",
+    seoTitle: "Kanban Board Best Practices for Teams",
     description:
-      "Master the art of Kanban with proven strategies that boost team efficiency. From WIP limits to swimlanes, learn how to optimize your visual workflow management.",
+      "Master Kanban workflows with proven strategies for WIP limits, swimlanes, cycle time tracking, and visual team delivery without bottlenecks.",
     author: "Michael Torres",
     date: "2026-01-25",
     readTime: "7 min read",
@@ -630,8 +636,9 @@ Kanban is a continuous flow system with no fixed iterations — work is pulled a
   {
     slug: "remote-team-collaboration-tools-2026",
     title: "Essential Remote Team Collaboration Tools for 2026",
+    seoTitle: "Remote Team Collaboration Tools (2026)",
     description:
-      "Navigate the remote work landscape with the best collaboration tools of 2026. From async communication to virtual workspaces, build a productive distributed team.",
+      "Explore the top remote team collaboration tools for 2026. Build a high-performing distributed workflow with async updates and AI planning.",
     author: "Emily Rodriguez",
     date: "2026-01-22",
     readTime: "9 min read",
@@ -752,8 +759,9 @@ The biggest challenge is communication gaps — information getting siloed, cont
   {
     slug: "productivity-hacks-busy-professionals",
     title: "15 Proven Productivity Hacks for Busy Professionals That Actually Work (2026)",
+    seoTitle: "15 Proven Productivity Hacks for 2026",
     description:
-      "Stop working harder — start working smarter. These 15 science-backed productivity hacks helped top professionals reclaim 10+ hours per week. Includes the Two-Minute Rule, time blocking, energy management, and more.",
+      "Discover 15 science-backed productivity techniques to eliminate distractions, master time blocking, and reclaim hours every workweek.",
     author: "David Kim",
     date: "2026-01-19",
     readTime: "10 min read",
@@ -880,6 +888,7 @@ Consolidate all active project streams into a single AI-driven dashboard. Use Sp
   {
     slug: "agile-methodology-beginners-guide",
     title: "Agile Methodology: A Complete Beginner's Guide for 2026",
+    seoTitle: "Agile Methodology Beginner Guide (2026)",
     description:
       "Start your Agile journey with this comprehensive guide. Understand iterative approaches and hybrid methods that modern teams use to deliver value faster.",
     author: "Jessica Martinez",
@@ -1012,6 +1021,7 @@ Software and product teams should start with Scrum or Kanban. Construction, engi
   {
     slug: "smart-calendar-scheduling-tips",
     title: "Smart Calendar Scheduling: 10 Tips to Reclaim Your Time",
+    seoTitle: "10 Smart Calendar Scheduling Tips",
     description:
       "Transform your calendar from a source of stress to a productivity powerhouse. Learn intelligent scheduling techniques that protect your focus time.",
     author: "Amanda Foster",
@@ -1138,6 +1148,7 @@ Research suggests more than 3-4 meetings per day significantly reduces productiv
   {
     slug: "team-communication-async-sync",
     title: "Mastering Team Communication: When to Go Async vs. Sync",
+    seoTitle: "Async vs Sync Team Communication Guide",
     description:
       "Learn when to use asynchronous vs. synchronous communication for maximum team efficiency. Build a communication culture that respects everyone's time.",
     author: "Robert Chang",
@@ -1285,6 +1296,7 @@ Start by documenting all decisions (not just discussing them verbally), replacin
   {
     slug: "burnout-prevention-strategies-teams",
     title: "Burnout Prevention: Strategies for Teams and Leaders",
+    seoTitle: "Team Burnout Prevention Strategies",
     description:
       "Recognize the signs of burnout and implement proven prevention strategies. Create a sustainable work environment that promotes long-term success.",
     author: "Dr. Lisa Park",
@@ -1420,8 +1432,9 @@ Stress is a temporary response to pressure — you feel overwhelmed but believe 
   {
     slug: "decision-making-frameworks-leaders",
     title: "10 Decision-Making Frameworks Every Leader Needs in 2026 (With Examples)",
+    seoTitle: "10 Leadership Decision Frameworks (2026)",
     description:
-      "Master the top 10 decision-making frameworks used by leaders at Google, Amazon, and SpaceX. Includes comparison table, real-world examples, and a free decision-making template.",
+      "Master 10 top leadership decision-making frameworks with comparison tables, real-world scenarios, and practical decision templates for 2026.",
     author: "Andrew Chen",
     date: "2026-04-12",
     readTime: "22 min read",
@@ -1805,6 +1818,7 @@ Frameworks create structured processes that override cognitive shortcuts. For ex
   {
     slug: "focus-deep-work-strategies",
     title: "Mastering Focus: Deep Work Strategies for the Distracted Age",
+    seoTitle: "Deep Work and Focus Strategies Guide",
     description:
       "Reclaim your ability to do meaningful, concentrated work. Practical strategies for achieving deep focus in a world designed to distract.",
     author: "James Rivera",
@@ -1971,8 +1985,9 @@ Build a deep work habit by scheduling fixed blocks on your calendar (same time d
   {
     slug: "goal-setting-okrs-teams",
     title: "The Complete Guide to Goal-Setting with OKRs for Teams in 2026",
+    seoTitle: "Goal Setting with OKRs for Teams (2026)",
     description:
-      "Learn how to set, track, and achieve team goals using OKRs (Objectives and Key Results). This comprehensive guide covers frameworks, real examples, common pitfalls, and tools for strategic goal prioritization with OKRs in 2026.",
+      "Learn how to set, track, and score team OKRs (Objectives and Key Results) with proven goal-setting frameworks and templates for 2026.",
     author: "Sarah Chen",
     date: "2026-04-10",
     readTime: "18 min read",
@@ -2324,8 +2339,9 @@ No. Most OKR experts recommend keeping OKRs separate from compensation and perfo
   {
     slug: "okr-templates-every-team",
     title: "Free OKR Templates for Every Team: 40+ Ready-to-Use Examples (2026)",
+    seoTitle: "40+ Free OKR Templates for Every Team (2026)",
     description:
-      "Copy-paste OKR templates for engineering, marketing, sales, HR, product, and leadership teams. Includes real-world examples, a scoring guide, and a 5-step writing framework.",
+      "Copy-paste OKR templates for engineering, product, marketing, sales, and leadership teams with scoring examples and a 5-step writing guide.",
     author: "SpaceLean Team",
     date: "2026-04-10",
     readTime: "18 min read",
@@ -2642,8 +2658,9 @@ Spreadsheets weren't built for OKR tracking. SpaceLean uses AI to automatically 
   {
     slug: "strategic-goal-prioritization-okrs",
     title: "Strategic Goal Prioritization with OKRs: A Framework for Leaders (2026)",
+    seoTitle: "Strategic Goal Prioritization with OKRs",
     description:
-      "Learn how to use OKRs to prioritize strategic goals, align teams, and focus resources on what matters most. Includes a step-by-step prioritization framework and real-world examples.",
+      "Use OKRs to prioritize strategic initiatives, align cross-functional teams, and focus engineering resources on high-impact deliverables.",
     author: "SpaceLean Team",
     date: "2026-04-11",
     readTime: "14 min read",
@@ -2819,8 +2836,9 @@ Yes — OKRs make resource allocation decisions explicit. When you have 3 Object
   {
     slug: "okr-management-complete-guide",
     title: "OKR Management: The Complete Guide to Setting, Tracking & Scoring OKRs (2026)",
+    seoTitle: "Complete OKR Management Guide (2026)",
     description:
-      "Master OKR management from planning to scoring. This comprehensive guide covers OKR cycles, alignment, tracking cadences, scoring methods, and common mistakes — with examples for every team.",
+      "Master end-to-end OKR management in 2026. Covers goal alignment, weekly check-ins, scoring rubrics, common pitfalls, and team examples.",
     author: "SpaceLean Team",
     date: "2026-04-12",
     readTime: "20 min read",
@@ -3088,8 +3106,9 @@ Use a combination of top-down and bottom-up: company leadership sets 2–3 strat
   {
     slug: "lean-project-management-software",
     title: "Lean Project Management Software: The 2026 Guide to Lean Scheduling Tools",
+    seoTitle: "Lean Project Management Software Guide (2026)",
     description:
-      "Discover the best lean project management software for eliminating waste and accelerating delivery. Compare lean scheduling tools, learn lean PM principles, and see how AI transforms lean workflows.",
+      "Discover the best lean project management software to eliminate waste, optimize workflow speed, and accelerate project delivery with AI.",
     author: "SpaceLean Team",
     date: "2026-04-12",
     readTime: "18 min read",
@@ -3394,8 +3413,9 @@ The 8 wastes are: (1) Overproduction — building features or deliverables nobod
   {
     slug: "sprint-planning-engineering-teams",
     title: "Sprint Planning for Engineering Teams: A Step-by-Step Guide (2026)",
+    seoTitle: "Engineering Sprint Planning Guide (2026)",
     description:
-      "Master sprint planning for engineering teams. Learn agile sprint scheduling best practices, how to run effective sprint ceremonies, and how AI sprint planning tools cut planning time by 80%.",
+      "Master agile sprint planning for engineering teams. Learn capacity forecasting, backlog refinement, and AI scheduling to cut planning time.",
     author: "SpaceLean Team",
     date: "2026-04-13",
     readTime: "13 min read",
@@ -3655,6 +3675,7 @@ Backlog refinement (grooming) happens 1–2 times per sprint to ensure the backl
   {
     slug: "okr-vs-kpi",
     title: "OKR vs KPI: Which Is Better for Your Team in 2026?",
+    seoTitle: "OKR vs KPI: Which Should You Use in 2026?",
     description:
       "OKRs vs KPIs — what's the difference and which goal framework should your team use? A complete comparison with examples, pros, cons, and when to use each.",
     author: "SpaceLean Team",
@@ -3867,8 +3888,9 @@ Best practice is 5–10 KPIs per team or function. Tracking more creates noise a
   {
     slug: "okr-vs-smart-goals",
     title: "OKR vs SMART Goals: A Complete Comparison for 2026",
+    seoTitle: "OKR vs SMART Goals Comparison (2026)",
     description:
-      "OKRs vs SMART goals — which framework drives better results? Compare the two most popular goal-setting methodologies with examples, templates, and guidance on when to use each.",
+      "OKRs vs SMART goals: compare both goal-setting frameworks side by side with examples, templates, and practical rules on when to use each.",
     author: "SpaceLean Team",
     date: "2026-04-13",
     readTime: "11 min read",
@@ -4103,8 +4125,9 @@ OKRs tend to work better for remote teams because their transparency and cascade
   {
     slug: "quarterly-okrs-vs-annual-goals",
     title: "Quarterly OKRs vs Annual Goals: Which Cadence Works Best?",
+    seoTitle: "Quarterly OKRs vs Annual Goals Guide",
     description:
-      "Should your team run quarterly OKRs or annual goals? Compare planning cadences with pros, cons, examples, and a framework for choosing the right approach for your organization size and growth stage.",
+      "Quarterly OKRs vs annual goals: compare planning cadences with pros, cons, real examples, and a selection guide by company growth stage.",
     author: "SpaceLean Team",
     date: "2026-04-13",
     readTime: "10 min read",
@@ -4316,8 +4339,9 @@ Best practice is 3–5 Objectives per team or level, with 2–5 Key Results per 
   {
     slug: "okr-software-comparison",
     title: "Best OKR Software in 2026: SpaceLean vs Lattice vs Asana vs Notion",
+    seoTitle: "Best OKR Software Comparison (2026)",
     description:
-      "Compare the best OKR software tools in 2026. SpaceLean vs Lattice vs Asana vs Notion — pricing, features, integrations, and which OKR tool is right for your team size and use case.",
+      "Compare the best OKR software tools in 2026: SpaceLean vs Lattice vs Asana vs Notion across pricing, alignment features, and team fit.",
     author: "SpaceLean Team",
     date: "2026-04-13",
     readTime: "14 min read",
@@ -4571,8 +4595,9 @@ Yes, but research consistently shows that OKR tracking in spreadsheets leads to 
   {
     slug: "lean-project-management-techniques",
     title: "10 Lean Project Management Techniques That Actually Work in 2026",
+    seoTitle: "10 Lean Project Management Techniques (2026)",
     description:
-      "Discover 10 proven lean project management techniques to eliminate waste, improve flow, and deliver projects faster. Practical frameworks with real examples for every team.",
+      "Explore 10 proven lean project management techniques to eliminate waste, smooth trade flow, and accelerate project completion across teams.",
     author: "SpaceLean Team",
     date: "2026-04-14",
     readTime: "10 min read",
@@ -4685,8 +4710,9 @@ Originally developed for shop floor organization, 5S can be applied to digital p
   {
     slug: "best-productivity-apps-teams-2026",
     title: "Best Productivity Apps for Teams in 2026: 15 Tools Compared",
+    seoTitle: "15 Best Team Productivity Apps (2026)",
     description:
-      "Compare the 15 best productivity apps for teams in 2026. From AI task managers to async communication tools — find the right stack for your team's workflow.",
+      "Compare the 15 best team productivity apps in 2026, from AI schedulers to async collaboration hubs, and choose the right software stack.",
     author: "SpaceLean Team",
     date: "2026-04-15",
     readTime: "12 min read",
@@ -4804,6 +4830,7 @@ AI task management is 4–5x faster for breaking down projects into tasks and si
   {
     slug: "align-team-goals-company-okrs",
     title: "How to Align Team Goals with Company OKRs: A Practical Guide",
+    seoTitle: "How to Align Team Goals with Company OKRs",
     description:
       "Learn how to cascade company OKRs to team and individual goals. Step-by-step guide with examples for product, engineering, marketing, and sales teams.",
     author: "SpaceLean Team",
@@ -4925,6 +4952,7 @@ Use a tool that connects individual, team, and company OKRs in a single view —
   {
     slug: "ai-project-management-guide",
     title: "How to Use AI for Project Management: The 2026 Guide",
+    seoTitle: "AI for Project Management Guide (2026)",
     description:
       "Learn how AI is transforming project management — from task generation to risk prediction. Practical guide with real examples of AI PM tools and workflows.",
     author: "SpaceLean Team",
@@ -5037,8 +5065,9 @@ AI PM tools need project history (past tasks, timelines, outcomes) to improve pr
   {
     slug: "okr-examples-startups",
     title: "OKR Examples for Startups: 30+ Templates for Every Team (2026)",
+    seoTitle: "30+ Startup OKR Examples for Teams (2026)",
     description:
-      "Get 30+ real OKR examples for startups — covering product, engineering, marketing, sales, and company-wide goals. Copy-paste templates with scoring guidance.",
+      "Explore 30+ startup OKR examples for product, engineering, marketing, sales, and company goals with ready-to-use templates and scoring tips.",
     author: "SpaceLean Team",
     date: "2026-04-18",
     readTime: "14 min read",
@@ -5169,6 +5198,7 @@ As soon as you have 5+ people or 2+ teams. Before that, a simple prioritized tas
   {
     slug: "lean-vs-agile-methodology",
     title: "Lean vs Agile: Which Project Management Methodology Is Right for Your Team?",
+    seoTitle: "Lean vs Agile Project Management Guide",
     description:
       "Lean vs Agile — understand the differences, strengths, and when to use each methodology. Includes a comparison table and hybrid approach guide.",
     author: "SpaceLean Team",
@@ -5291,8 +5321,9 @@ Scrumban combines Scrum's time-boxed sprints with Kanban's pull-based flow and W
   {
     slug: "quarterly-review-guide",
     title: "How to Run Effective Quarterly Reviews: A Leader's Playbook",
+    seoTitle: "How to Run Effective Quarterly Reviews",
     description:
-      "Learn how to run quarterly business reviews that drive alignment, accountability, and action. Includes agenda templates, OKR scoring, and retrospective frameworks.",
+      "Run effective quarterly business reviews that drive accountability. Includes QBR agenda templates, OKR scoring guides, and review checklists.",
     author: "SpaceLean Team",
     date: "2026-04-20",
     readTime: "8 min read",
@@ -5411,6 +5442,7 @@ A successful quarterly review evaluates four essential dimensions of company and
   {
     slug: "manage-multiple-projects",
     title: "How to Manage Multiple Projects Without Losing Your Sanity",
+    seoTitle: "How to Manage Multiple Projects Effectively",
     description:
       "Juggling multiple projects? Learn proven frameworks for multi-project management — from priority matrices to time-blocking strategies that prevent burnout.",
     author: "SpaceLean Team",
@@ -5538,8 +5570,9 @@ Managing multiple concurrent projects creates severe cognitive fragmentation if 
   {
     slug: "delegation-guide-leaders",
     title: "Delegation Mastery: A Leader's Complete Guide to Delegating Work",
+    seoTitle: "Delegation Mastery Guide for Leaders",
     description:
-      "Master the art of delegation with this complete guide. Learn the 5 levels of delegation, what to delegate (and what not to), and how to build trust through empowerment.",
+      "Master executive delegation with 5 clear authority levels, frameworks on what to hand off, and practical coaching habits that build team trust.",
     author: "SpaceLean Team",
     date: "2026-04-22",
     readTime: "9 min read",
@@ -5672,8 +5705,9 @@ Effective delegation is not binary. Use the 5 levels of delegation to grant auto
   {
     slug: "digital-minimalism-professionals",
     title: "Digital Minimalism for Professionals: Reclaim Your Focus in 2026",
+    seoTitle: "Digital Minimalism for Professionals (2026)",
     description:
-      "Apply digital minimalism to your professional life. Learn how to eliminate digital distractions, simplify your tool stack, and reclaim 10+ hours per week of deep work time.",
+      "Apply digital minimalism to cut workplace distractions, consolidate bloated software stacks, and reclaim hours of deep work every week.",
     author: "SpaceLean Team",
     date: "2026-04-23",
     readTime: "8 min read",
@@ -5797,6 +5831,7 @@ Reclaim your attention and focus by eliminating digital clutter in 7 structured 
   {
     slug: "product-roadmap-planning-guide",
     title: "Product Roadmap Planning: A Complete Guide for 2026",
+    seoTitle: "Product Roadmap Planning Guide (2026)",
     description:
       "Learn how to plan, prioritize, and execute a product roadmap. Includes roadmap templates, prioritization frameworks, and how to connect roadmaps to OKRs.",
     author: "SpaceLean Team",
@@ -5927,8 +5962,9 @@ Traditional feature roadmaps commit to specific delivery dates months in advance
   {
     slug: "project-management-small-teams",
     title: "Project Management for Small Teams: Tools, Tips & Best Practices",
+    seoTitle: "Project Management for Small Teams Guide",
     description:
-      "A practical guide to project management for small teams (2–15 people). Learn lightweight frameworks, tool recommendations, and the mistakes small teams make.",
+      "A practical guide to project management for small teams of 2 to 15 people, covering lightweight workflows, tool picks, and common mistakes.",
     author: "SpaceLean Team",
     date: "2026-04-25",
     readTime: "8 min read",
@@ -6045,6 +6081,7 @@ Small teams (3–10 people) cannot afford the overhead of heavy enterprise proje
   {
     slug: "scrum-vs-kanban-comparison",
     title: "Scrum vs Kanban: Which Agile Framework Should Your Team Use?",
+    seoTitle: "Scrum vs Kanban Framework Comparison",
     description:
       "A detailed comparison of Scrum and Kanban frameworks. Learn the differences, strengths, and how to choose the right approach for your team's workflow.",
     author: "SpaceLean Team",
@@ -6169,8 +6206,9 @@ Start with Scrum if your team is new to Agile. The structure (sprints, ceremonie
   {
     slug: "construction-project-management-ai",
     title: "AI Construction Scheduling: The Complete Guide for 2026",
+    seoTitle: "AI Construction Scheduling Guide (2026)",
     description:
-      "How AI is transforming construction project scheduling — from BIM-to-schedule automation to predictive risk analysis. Complete guide for GCs, PMs, and owners.",
+      "See how AI transforms construction scheduling with BIM-to-4D automation, Monte Carlo risk simulation, and real-time delay recovery tools.",
     author: "SpaceLean Team",
     date: "2026-04-27",
     readTime: "12 min read",
@@ -6303,6 +6341,7 @@ A tier-1 General Contractor managing a 32-story commercial tower in Chicago adop
   {
     slug: "startup-growth-metrics-okrs",
     title: "Startup Growth Metrics: 12 KPIs to Track with OKRs in 2026",
+    seoTitle: "12 Startup Growth Metrics to Track with OKRs",
     description:
       "The 12 most important startup growth metrics and how to track them using OKRs. Includes formulas, benchmarks, and OKR template examples for each metric.",
     author: "SpaceLean Team",

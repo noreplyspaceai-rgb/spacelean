@@ -5,7 +5,7 @@
   "description": "Agent-readable catalog metadata for SpaceLean AI construction scheduling, 4D BIM sequencing, and project controls platform.",
   "publisher": "SpaceLean AI Inc.",
   "url": "https://spacelean.ai/okf/",
-  "updated_at": "2026-07-21",
+  "updated_at": "2026-12-01",
   "resources": [
     {
       "type": "ProductOverview",

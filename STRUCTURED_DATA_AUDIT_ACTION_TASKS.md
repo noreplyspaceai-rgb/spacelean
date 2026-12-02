@@ -302,7 +302,8 @@ flowchart TD
 
 ---
 
-### Task 5: Implement SaaS `Product` & `AggregateOffer` Schemas on Homepage & Pricing
+### Task 5: [COMPLETED] Implement SaaS `Product` & `AggregateOffer` Schemas on Homepage & Pricing
+- **Status**: ✅ **COMPLETED** (November 2026)
 - **Audit Flag**: `[x] Product Schema [Low Impact]`
 - **Issue**: "No Product schema. If you offer purchasable items or SaaS plans, add Product JSON-LD."
 - **Pages Affected**:
@@ -377,7 +378,7 @@ flowchart TD
 | **S2** | **Founder & Author `Person` Schemas** | **High** | **Completed** | `app/layout.tsx`, `app/about/page.tsx`, `app/blogs/[slug]/page.tsx` | **+3.5 pts** |
 | **S3** | **Dual `Article`/`BlogPosting` & Blog Hub `CollectionPage`** | **Medium** | **Completed** | `app/blogs/[slug]/page.tsx`, `app/blogs/page.tsx` | **+2.0 pts** |
 | **S4** | **Site-Wide `BreadcrumbList` Deployment** | **Medium** | **Completed** | `app/about/page.tsx`, `app/blogs/page.tsx`, `app/space-lean-core/page.tsx`, `app/compare/page.tsx`, `app/tools/page.tsx`, `app/technology/page.tsx`, `app/pricing/page.tsx` | **+2.0 pts** |
-| **S5** | **SaaS `Product` & `AggregateOffer` Schema** | **Low** | 20 mins | `app/page.tsx`, `app/pricing/page.tsx` | **+1.5 pts** |
+| **S5** | **SaaS `Product` & `AggregateOffer` Schema** | **Low** | **Completed** | `app/page.tsx`, `app/pricing/page.tsx` | **+1.5 pts** |
 | **Total** | **All 5 Structured Data Audit Fixes** | **Category Complete** | **2.5 Hours** | **12 Pages Across Application** | **+13.0 pts** |
 
 ---
@@ -410,4 +411,156 @@ New Projected Score: 87 / 100 (Excellence Tier Achieved)
    - `@type: "Product"` present in `index.html` and `pricing.html`
 3. **Google Rich Results Test & Schema Validator**:
    Validate exported HTML in [Schema.org Validator](https://validator.schema.org/) and [Google Rich Results Test](https://search.google.com/test/rich-results) with 0 errors and 0 missing required fields.
+
+---
+
+## 7. E-E-A-T Signals Audit — Action Tasks
+
+> **Audit Section:** E-E-A-T Signals (Category Weight: 20% | Current Score: 12/20 | Target: 17/20)  
+> **Potential Gain:** +5 pts unlockable from resolving the flagged items below.  
+> **Source:** aibizmod AI Search Visibility Engine — Section 3 "E-E-A-T Signals"
+
+---
+
+### Task E1: Strengthen Case Studies / Portfolio with Specific Metrics & Client Confirmation
+- **Status**: `[ ]` **TODO**
+- **Audit Flag**: `Case Studies / Portfolio [High Impact]`
+- **Issue**: "Case study content detected with results — ensure each study includes specific metrics and client confirmation."
+- **Pages Affected**:
+  - `app/page.tsx` (Homepage case study references)
+  - Any dedicated `/case-studies/` or `/portfolio/` pages
+- **Action Items**:
+  1. For every case study block on the site, add at least **one quantified metric** (e.g., "Reduced schedule preparation time by 68%", "Delivered 50+ projects on time").
+  2. Add **client attribution** — company name, role (e.g., "John Smith, Project Controls Manager, Turner Construction") to each testimonial or case study reference.
+  3. Include a **client confirmation statement** (e.g., quote, logo, or verifiable reference link) alongside each result to allow AI engines to independently verify the claim.
+  4. Update `CaseStudy` or `Review` structured data blocks with specific `reviewBody`, `author`, and `itemReviewed` properties.
+- **Expected Lift**: Contributes to the **+5 pts** potential gain on the E-E-A-T signal score.
+
+---
+
+### Task E2: Add Author Credential Pages & Profile Links (Author Profiles)
+- **Status**: `[ ]` **TODO**
+- **Audit Flag**: `Author Profiles [High Impact]`
+- **Issue**: "Author names mentioned but without credentials or profile pages — AI cannot verify expertise."
+- **Pages Affected**:
+  - `app/about/page.tsx` (`/about`)
+  - `app/blogs/[slug]/page.tsx` (all blog articles)
+  - `lib/authors-data.ts` (author data source)
+- **Action Items**:
+  1. Create a dedicated **author profile page** for each author (e.g., `/authors/bibin-prathap`) that lists:
+     - Full name, job title, years of experience
+     - Academic credentials (degrees, certifications)
+     - Verifiable external links: LinkedIn URL, GitHub, published papers, conference talks
+     - List of articles written on the site
+  2. On each **blog post page**, update the author byline to include a link to the author's profile page (not just a name).
+  3. In `lib/authors-data.ts`, add `credentials`, `linkedinUrl`, `educationCredential`, and `sameAs` fields for every author entry.
+  4. Ensure each author's `Person` JSON-LD schema (from Task 2) includes `hasCredential`, `alumniOf`, and `sameAs` with verified external URLs.
+- **Expected Lift**: **High Impact** — directly enables AI engines to verify author expertise and boosts E-E-A-T signal score significantly.
+
+---
+
+### Task E3: Enhance Named Testimonials with Specific Outcomes & Role/Company Attribution
+- **Status**: `[ ]` **TODO**
+- **Audit Flag**: `Named Testimonials & Social Proof [High Impact]`
+- **Issue**: "Named testimonials present — add specific outcomes or role/company attribution for full marks."
+- **Pages Affected**:
+  - `app/page.tsx` (Homepage testimonials section)
+  - Any `/testimonials/` or `/reviews/` pages
+- **Action Items**:
+  1. For each existing testimonial, enrich the content to include:
+     - **Specific quantified outcome** (e.g., "Cut our BIM-to-schedule workflow from 3 days to under 1 hour")
+     - **Full name + role + company** (e.g., "Sarah Lee, VDC Manager, Skanska USA")
+     - Optional: a **project context** (type, scale, location)
+  2. Update the `Review` / `Testimonial` schema markup for each testimonial to include `author.name`, `author.jobTitle`, `author.worksFor`, and `reviewBody` with specific outcome language.
+  3. Where possible, add **verifiable social proof** — a LinkedIn profile link, company logo, or project photo — adjacent to each testimonial block.
+- **Expected Lift**: Completes the partial pass on this High Impact signal for full E-E-A-T marks.
+
+---
+
+### Task E4: Enrich Team / About Page with Specific Expertise, Years & Credentials
+- **Status**: `[ ]` **TODO**
+- **Audit Flag**: `Team / About Page [High Impact]`
+- **Issue**: "Team/About content with some experience details — add specific expertise, years, and credentials."
+- **Pages Affected**:
+  - `app/about/page.tsx` (`https://spacelean.ai/about`)
+- **Action Items**:
+  1. For each team member listed on `/about`:
+     - Add **years of experience** (e.g., "12+ years in construction technology")
+     - Add **specific domain expertise** (e.g., "Specialist in 4D BIM, CPM scheduling, and Monte Carlo simulation")
+     - Add **credentials or certifications** (e.g., "PMP certified", "MSc in Construction Engineering from XYZ University")
+  2. Ensure each person has a **clickable LinkedIn profile link** or external verifiable profile.
+  3. Add an **"Our Expertise" summary section** at the top of the About page that quantifies collective experience (e.g., "Combined 40+ years of construction technology experience across 6 countries").
+  4. Update `Person` JSON-LD schemas in `app/about/page.tsx` to include `hasCredential`, `knowsAbout`, `alumniOf`, and `yearsOfExperience` for each team member.
+- **Expected Lift**: Converts the partial pass into a full pass on this High Impact E-E-A-T signal.
+
+---
+
+### Task E5: Add Contact Transparency — Email, Phone & Business Address
+- **Status**: `[ ]` **TODO**
+- **Audit Flag**: `Contact Transparency [Med Impact]`
+- **Issue**: "Only one contact method found — add email, phone, and business address."
+- **Pages Affected**:
+  - `app/page.tsx` (Homepage footer / contact section)
+  - `app/layout.tsx` (`Organization` schema `contactPoint`)
+  - `app/request-a-demo/page.tsx` (`/request-a-demo`)
+  - Site footer component (wherever the global footer is defined)
+- **Action Items**:
+  1. Add at minimum **three contact methods** visibly on the site:
+     - **Email address** (e.g., `hello@spacelean.ai` or `support@spacelean.ai`) — rendered as a `mailto:` link
+     - **Phone number** — rendered as a `tel:` link
+     - **Business mailing address** — full street address, city, country
+  2. Update the `Organization` JSON-LD in `app/layout.tsx` — add `contactPoint` entries for email and telephone, and populate the `address` property with a complete `PostalAddress` object.
+  3. Consider adding a dedicated `/contact` page if one doesn't already exist, linking to it from the main navigation and footer.
+- **Expected Lift**: Resolves the Med Impact partial contact transparency flag; contributes to overall E-E-A-T credibility.
+
+---
+
+### Task E6: Add Quantified Experience Signals Across Site Content
+- **Status**: `[ ]` **TODO**
+- **Audit Flag**: `Quantified Experience Signals [Med Impact]` ❌ **(Currently Failing)**
+- **Issue**: "No quantified experience signals. Add specific claims like '7+ years of experience' and '50+ projects delivered' with evidence."
+- **Pages Affected**:
+  - `app/page.tsx` (Homepage hero / stats section)
+  - `app/about/page.tsx` (`/about`)
+  - `app/space-lean-core/page.tsx` (`/space-lean-core`)
+- **Action Items**:
+  1. Add a **stats / social proof bar** on the homepage (or hero section) with specific quantified claims, e.g.:
+     - "7+ Years of Construction AI Research"
+     - "50+ Projects Delivered Globally"
+     - "94% Delay Prediction Accuracy"
+     - "60-Second BIM-to-Schedule Conversion"
+  2. Each quantified claim should ideally be backed by a **footnote, link, or reference** (e.g., link to a case study, methodology page, or published research) so AI engines can verify the claim.
+  3. Add `description` text in the `Organization` and `SoftwareApplication` JSON-LD schemas that explicitly includes these quantified experience signals.
+  4. On the `/about` page, add a "Track Record" or "Experience" subsection that lists verifiable project milestones with dates.
+- **Expected Lift**: Resolves the **only currently red ❌ flag** in this category — highest priority among the Med Impact items.
+
+---
+
+## 8. E-E-A-T Signals Implementation Schedule
+
+| Task ID | Signal Check | Impact | Status | Pages to Modify | Score Lift |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| **E1** | Case Studies / Portfolio — Add Metrics & Client Confirmation | **High** | `[ ]` TODO | `app/page.tsx`, case study pages | **+1.0 pt** |
+| **E2** | Author Profiles — Add Credentials & Profile Pages | **High** | `[ ]` TODO | `app/about/page.tsx`, `app/blogs/[slug]/page.tsx`, `lib/authors-data.ts`, `/authors/[slug]` pages | **+1.5 pts** |
+| **E3** | Named Testimonials — Add Outcomes & Role/Company Attribution | **High** | `[ ]` TODO | `app/page.tsx`, testimonials section | **+0.5 pt** |
+| **E4** | Team / About Page — Add Expertise, Years & Credentials | **High** | `[ ]` TODO | `app/about/page.tsx` | **+1.0 pt** |
+| **E5** | Contact Transparency — Add Email, Phone & Address | **Med** | `[ ]` TODO | `app/layout.tsx`, footer component, `app/request-a-demo/page.tsx` | **+0.5 pt** |
+| **E6** | Quantified Experience Signals — Add Specific Claims with Evidence | **Med** | `[ ]` TODO | `app/page.tsx`, `app/about/page.tsx`, `app/space-lean-core/page.tsx` | **+0.5 pt** |
+| **Total** | **All 6 E-E-A-T Signal Fixes** | **Category** | — | **8+ Pages** | **+5.0 pts** |
+
+---
+
+## 9. E-E-A-T Post-Implementation Score Projection
+
+```
+E-E-A-T Signals Score:
+  Baseline:  12 / 20  (Partial — 20% category weight)
+  Target:    17 / 20  (Excellent tier, all flagged items resolved)
+  Potential: +5 pts confirmed by aibizmod audit
+
+Overall AI Visibility Score Impact (combined with Structured Data fixes):
+  Structured Data Baseline: 17 / 30  → Target: 30 / 30  (+13 pts)
+  E-E-A-T Baseline:         12 / 20  → Target: 17 / 20  (+5 pts)
+  Combined New Score Projection:  87–92 / 100  (Excellence Tier)
+```
 

@@ -73,7 +73,7 @@ function FeatureCard({
         </div>
 
         {/* Card body */}
-        <div className="flex flex-col flex-1 p-5 gap-4">
+        <div className="flex flex-col flex-1 p-5 gap-3">
           {/* Icon + subtitle */}
           <div className="flex items-center gap-2">
             <motion.div
@@ -92,8 +92,13 @@ function FeatureCard({
             {title}
           </h3>
 
+          {/* Description */}
+          <p className="text-xs text-gray-500 leading-relaxed line-clamp-3">
+            {feature.cardDescription || description}
+          </p>
+
           {/* CTA */}
-          <div className="mt-auto inline-flex items-center gap-1.5 text-xs font-medium text-blue-500/80 group-hover:text-blue-600 transition-all duration-300">
+          <div className="mt-auto pt-2 inline-flex items-center gap-1.5 text-xs font-medium text-blue-500/80 group-hover:text-blue-600 transition-all duration-300">
             Explore
             <motion.div
               whileHover={{ x: 4 }}
@@ -140,7 +145,7 @@ export default function FeaturesSection() {
           </span>
 
           <h2 className="text-3xl sm:text-5xl font-normal lg:text-4xl tracking-tight leading-tight !text-cyan-500 max-w-xl">
-            Seven pillars of{" "}
+            Eight pillars of{" "}
             <span className="font-bold text-5xl lg:text-5xl !text-cyan-500">
               scheduling intelligence.
             </span>
@@ -170,16 +175,23 @@ export default function FeaturesSection() {
           ))}
         </div>
 
-        {/* 7th card — centred */}
-        <div className="mt-4 flex justify-center">
-          <div className="w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)]">
-            <FeatureCard
-              feature={FEATURES[6]}
-              index={6}
-              inView={inView}
-            />
+        {/* 7th and 8th cards — centred */}
+        {FEATURES.length > 6 && (
+          <div className="mt-4 flex flex-col sm:flex-row justify-center gap-4">
+            {FEATURES.slice(6).map((feature, i) => (
+              <div
+                key={feature.id}
+                className="w-full sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)]"
+              >
+                <FeatureCard
+                  feature={feature}
+                  index={6 + i}
+                  inView={inView}
+                />
+              </div>
+            ))}
           </div>
-        </div>
+        )}
 
       </div>
     </section>

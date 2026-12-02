@@ -3,7 +3,7 @@ import SafetyInspectionClient from "./SafetyInspectionClient";
 
 export const metadata: Metadata = {
   title: "Construction Safety Inspection Checklist | SpaceLean",
-  description: "Create, manage, and export construction site safety inspections. Audit PPE, scaffolding, electrical, fire safety, housekeeping, working at height, and equipment hazards with instant PDF reports.",
+  description: "Create and export construction site safety inspections. Audit PPE, scaffolding, electrical, fire safety, and equipment hazards with free PDF reports.",
   keywords: [
     "construction safety inspection checklist",
     "site safety audit tool",

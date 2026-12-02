@@ -17,6 +17,7 @@ const footerLinks = {
   resources: {
     title: "Resources",
     links: [
+      { label: "Support & Help Centre", href: "/support" },
       { label: "Technology & VeritasGraph", href: "/technology" },
       { label: "Blog", href: "/blogs" },
       { label: "Videos", href: "/videos" },
@@ -76,6 +77,7 @@ const footerBaseLinks = [
   { label: "Best OKR Software", href: "/blogs/okr-software-comparison" },
   { label: "Comparisons", href: "/compare" },
   { label: "Blog", href: "/blogs" },
+  { label: "Support", href: "/support" },
   { label: "Request a Demo", href: "/request-a-demo" },
   { label: "About", href: "/about" },
   { label: "Careers", href: "/careers" },

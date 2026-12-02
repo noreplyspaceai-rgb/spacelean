@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
-    title: `${solution.title} | SpaceLean`,
+    title: solution.seoTitle || `${solution.title} | SpaceLean`,
     description: solution.metaDescription,
     keywords: solution.keywords,
     alternates: {

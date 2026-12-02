@@ -4,9 +4,9 @@ import FAQ from '@/components/FAQ';
 import WhyUs from '@/components/WhyUs';
 
 export const metadata: Metadata = {
-    title: "Construction Scheduling Software Pricing | SpaceLean — Free, Pro & Enterprise",
+    title: "Pricing Plans | SpaceLean Construction Scheduling AI",
     description:
-        "Explore SpaceLean pricing for AI-powered construction scheduling. Free plan includes BIM viewer and AI task generator. Pro at $19/user/month includes 4D sequencing, Monte Carlo risk analysis, and P6 export.",
+        "Explore SpaceLean AI construction scheduling pricing. Start free with BIM and task generation, or upgrade to Pro ($19/user/mo) for 4D sequencing.",
     keywords: [
         "SpaceLean pricing",
         "AI project management cost",

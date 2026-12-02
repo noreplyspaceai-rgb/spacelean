@@ -4,7 +4,7 @@ import CareersClient from "@/components/CareersClient";
 export const metadata: Metadata = {
   title: "Careers | SpaceLean",
   description:
-    "Explore career opportunities at SpaceLean and join our team building AI-powered construction technology.",
+    "Explore open careers at SpaceLean and help our engineering and AI research teams build automated construction scheduling technology.",
   keywords: [
     "SpaceLean careers",
     "construction tech jobs",
